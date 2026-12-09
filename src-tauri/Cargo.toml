@@ -1,0 +1,31 @@
+[package]
+name = "qweather"
+version = "1.0.0"
+description = "Q天气 - Windows 11 QWeather desktop app"
+authors = ["zyq"]
+edition = "2021"
+rust-version = "1.90"
+
+[lib]
+name = "qweather_lib"
+crate-type = ["rlib"]
+test = false
+doctest = false
+
+[build-dependencies]
+tauri-build = { version = "2.7.4", features = [] }
+
+[dependencies]
+chrono = "0.4.42"
+keyring = { version = "3.6.3", features = ["windows-native"] }
+reqwest = { version = "0.12.24", features = ["json", "gzip", "brotli", "deflate"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2.12.5", features = [] }
+tauri-plugin-opener = "2.7.2"
+tokio = { version = "1.48", features = ["macros", "rt-multi-thread"] }
+url = "2.5"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.61.3", features = ["Devices_Geolocation", "Foundation"] }
+windows-future = { version = "0.2.1", features = ["std"] }

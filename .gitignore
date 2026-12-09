@@ -1,0 +1,9 @@
+node_modules/
+dist/
+src-tauri/target/
+release/
+docs/*.png
+!docs/screenshot.png
+*.log
+.DS_Store
+Thumbs.db
