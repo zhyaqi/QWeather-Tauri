@@ -1928,6 +1928,41 @@ button:disabled {
   font-size: 12px;
 }
 
+.license-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+  padding: 4px 2px 0;
+  color: #8295a4;
+  font-size: 12px;
+}
+
+.license-row > span,
+.license-row button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.license-row svg {
+  width: 14px;
+  height: 14px;
+}
+
+.license-row button {
+  padding: 3px 0;
+  border: 0;
+  color: #348ab5;
+  background: transparent;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.license-row button:hover {
+  color: #116d9e;
+}
+
 .loading-cover {
   position: absolute;
   z-index: 10;

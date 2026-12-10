@@ -3,6 +3,7 @@ import {
   ExternalLink,
   Eye,
   EyeOff,
+  FileText,
   KeyRound,
   Loader2,
   LocateFixed,
@@ -207,6 +208,25 @@ export function SettingsSheet({
             <strong>本地优先</strong>
             API Key 保存在 Windows 凭据管理器。经纬度仅用于向 QWeather 查询天气，不记录移动轨迹。
           </span>
+        </div>
+        <div className="license-row">
+          <span>
+            <FileText />
+            开源协议
+          </span>
+          <button
+            type="button"
+            onClick={() =>
+              isTauri
+                ? openUrl("https://github.com/zhyaqi/QWeather-Tauri/blob/main/LICENSE")
+                : window.open(
+                    "https://github.com/zhyaqi/QWeather-Tauri/blob/main/LICENSE",
+                    "_blank",
+                  )
+            }
+          >
+            MIT License <ExternalLink />
+          </button>
         </div>
       </aside>
     </div>

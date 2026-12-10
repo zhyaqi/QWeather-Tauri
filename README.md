@@ -90,4 +90,8 @@ src-tauri/capabilities/   Tauri 2 权限配置
 - IP 近似定位可以在设置中关闭。
 - 天气数据由和风天气 QWeather 提供。
 
+## 开源协议
+
+本项目使用 [MIT License](LICENSE)。你可以自由使用、修改、分发和商业使用本项目，但需要保留原版权声明和许可证文本。
+
 安装包未进行商业代码签名，Windows SmartScreen 可能显示“未知发布者”。
